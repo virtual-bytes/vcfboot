@@ -5,13 +5,13 @@
 <h1 align="center">vcfboot</h1>
 
 <p align="center">
-  <strong>Bare Dell PowerEdge servers to a VMware Cloud Foundation 9.1.1 management domain.</strong><br>
+  <strong>Bare Dell PowerEdge servers to a VMware Cloud Foundation 9.1.1 or 9.1.2 management domain.</strong><br>
   One inventory, one guided web UI, one appliance. By <a href="https://virtualbytes.io">Virtual Bytes</a>.
 </p>
 
 <p align="center">
   <a href="../../releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/virtual-bytes/vcfboot?label=download&color=2dd4bf"></a>
-  <img alt="VCF 9.1.1" src="https://img.shields.io/badge/VCF-9.1.1-5b8def">
+  <img alt="VCF 9.1.1 | 9.1.2" src="https://img.shields.io/badge/VCF-9.1.1%20%7C%209.1.2-5b8def">
   <img alt="Dell PowerEdge 14G or newer" src="https://img.shields.io/badge/Dell%20PowerEdge-14G%20or%20newer-5b8def">
   <img alt="Labs and PoC" src="https://img.shields.io/badge/for-labs%20%26%20PoC-f5a524">
 </p>
@@ -49,7 +49,7 @@ Get the OVA from **[Releases](../../releases/latest)**:
 Check the download before you deploy it:
 
 ```bash
-sha256sum -c vcfboot-1.0.0.ova.sha256
+sha256sum -c vcfboot-1.1.0.ova.sha256
 ```
 
 ## What you need
@@ -65,8 +65,8 @@ sha256sum -c vcfboot-1.0.0.ova.sha256
 
 **Your own media.** The appliance ships no Broadcom, VMware or Microsoft software. You bring:
 
-- the ESX 9.1.1 installer ISO;
-- the VCF Installer OVA (9.1.1);
+- the ESX installer ISO, 9.1.1 or 9.1.2;
+- the VCF Installer OVA of the same release;
 - your VCF Activation Code, or an offline depot;
 - for the optional domain controller, a Windows Server 2025 ISO and its licence.
 

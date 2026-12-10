@@ -1,4 +1,4 @@
-# Third-party licences: vcfboot 1.0.0
+# Third-party licences: vcfboot 1.1.0
 
 vcfboot is © Virtual Bytes and MIT licensed (see [LICENSE](LICENSE)).
 It includes the components below, each under its own licence. The Go modules
