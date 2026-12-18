@@ -1,0 +1,16 @@
+vcfboot
+Copyright 2026 Virtual Bytes (virtualbytes.io)
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+Releases 1.1.0 and earlier were published under the MIT License.
+
+"vcfboot" and "Virtual Bytes" are names of Virtual Bytes. The licence grants
+no right to use them, except to describe where the work came from.
+
+vcfboot is for labs and proofs of concept, not production. It is provided
+AS IS, without warranty of any kind. It is not affiliated with, endorsed by
+or supported by Broadcom (VMware), Dell, HPE or Microsoft, and it contains no
+Broadcom, VMware or Microsoft software.
+
+The appliance includes third-party software under its own licences: see
+THIRD-PARTY-LICENSES.md.

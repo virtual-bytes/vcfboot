@@ -1,6 +1,6 @@
 # Third-party licences: vcfboot 1.1.0
 
-vcfboot is © Virtual Bytes and MIT licensed (see [LICENSE](LICENSE)).
+vcfboot is © Virtual Bytes and licensed under the Apache License 2.0 (see [LICENSE](LICENSE) and [NOTICE](NOTICE)).
 It includes the components below, each under its own licence. The Go modules
 are the ones linked into the shipped `vcfboot` binary, as the binary records them
 (`go version -m`); the texts are taken verbatim from each pinned module.

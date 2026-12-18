@@ -155,6 +155,6 @@ Run the appliance on a management network only administrators can reach. To repo
 
 ## Licence
 
-vcfboot is © Virtual Bytes and [MIT licensed](LICENSE). The appliance includes third-party software under its own licences: see [THIRD-PARTY-LICENSES.md](THIRD-PARTY-LICENSES.md), including how to get the source of the Photon OS packages.
+vcfboot is © Virtual Bytes and licensed under the [Apache License 2.0](LICENSE); see also [NOTICE](NOTICE). Releases 1.1.0 and earlier were published under the MIT License. The appliance includes third-party software under its own licences: see [THIRD-PARTY-LICENSES.md](THIRD-PARTY-LICENSES.md), including how to get the source of the Photon OS packages.
 
 <sub>VMware, VMware Cloud Foundation, VCF, ESX, vSAN, vCenter and NSX are trademarks of Broadcom. Dell, PowerEdge and iDRAC are trademarks of Dell Inc. HPE, ProLiant and iLO are trademarks of Hewlett Packard Enterprise. Windows Server is a trademark of Microsoft. vcfboot is not affiliated with, endorsed by or supported by Broadcom, Dell, HPE or Microsoft.</sub>
